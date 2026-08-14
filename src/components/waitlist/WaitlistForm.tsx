@@ -62,7 +62,7 @@ export function WaitlistForm() {
             initial={{ opacity: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.98 }}
             onSubmit={handleSubmit}
-            className="glass-capsule rounded-full p-1.5 md:p-2 flex items-center gap-2 md:gap-4 transition-all duration-300 w-full focus-within:border-foreground/40 focus-within:ring-1 focus-within:ring-foreground/30 shadow-2xl"
+            className="glass-capsule rounded-3xl sm:rounded-full p-2.5 sm:p-2 flex flex-col sm:flex-row items-center gap-2.5 sm:gap-4 transition-all duration-300 w-full focus-within:border-foreground/40 focus-within:ring-1 focus-within:ring-foreground/30 shadow-2xl"
           >
             <label htmlFor="waitlist-form-input" className="sr-only">
               Email Address
@@ -78,7 +78,7 @@ export function WaitlistForm() {
               }}
               placeholder={siteConfig.hero.inputPlaceholder.toUpperCase()}
               disabled={status === "loading"}
-              className="bg-transparent border-none outline-none focus:outline-none focus:ring-0 text-foreground font-mono text-[11px] md:text-xs tracking-[0.15em] placeholder:text-foreground/40 flex-1 px-4 md:px-6 uppercase w-full min-w-0"
+              className="bg-transparent border-none outline-none focus:outline-none focus:ring-0 text-foreground font-mono text-xs tracking-[0.15em] placeholder:text-foreground/40 flex-1 px-4 sm:px-6 py-2.5 sm:py-0 uppercase w-full min-w-0 text-center sm:text-left"
               aria-required="true"
               aria-invalid={status === "error"}
               aria-describedby={status === "error" ? "waitlist-error-desc" : undefined}
@@ -87,7 +87,7 @@ export function WaitlistForm() {
             <button
               type="submit"
               disabled={status === "loading"}
-              className="group bg-foreground text-[#080909] font-mono text-[11px] md:text-xs font-semibold px-5 md:px-8 py-3 md:py-4 rounded-full uppercase tracking-[0.15em] hover:bg-foreground/90 transition-all duration-200 shrink-0 flex items-center gap-2 active:scale-95 disabled:opacity-75 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-foreground cursor-pointer"
+              className="group bg-foreground text-[#080909] font-mono text-xs font-semibold px-6 sm:px-8 py-3.5 sm:py-4 rounded-full uppercase tracking-[0.15em] hover:bg-foreground/90 transition-all duration-200 w-full sm:w-auto shrink-0 flex items-center justify-center gap-2 active:scale-95 disabled:opacity-75 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-foreground cursor-pointer"
             >
               {status === "loading" ? (
                 <>
@@ -159,7 +159,7 @@ export function WaitlistForm() {
 
       {/* Microcopy below input */}
       {status !== "success" && (
-        <p className="mt-3 px-4 font-mono text-[11px] text-foreground/40 tracking-[0.15em] uppercase">
+        <p className="mt-3 px-2 sm:px-4 font-mono text-[10px] sm:text-[11px] text-foreground/40 tracking-[0.15em] uppercase text-center sm:text-left">
           {siteConfig.hero.microcopy}
         </p>
       )}

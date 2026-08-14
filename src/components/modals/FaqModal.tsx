@@ -39,7 +39,7 @@ export function FaqModal() {
         aria-label="Open FAQ modal"
       >
         <HelpCircle className="w-3.5 h-3.5 text-foreground/50 group-hover:text-foreground transition-colors" />
-        <span>HOW IT WORKS</span>
+        <span className="hidden sm:inline">HOW IT WORKS</span>
       </button>
 
       <AnimatePresence>
