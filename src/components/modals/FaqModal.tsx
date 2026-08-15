@@ -27,7 +27,7 @@ export function FaqModal() {
       num: "03",
       question: "IS SPARLINK FREE FOR ATHLETES ON WAITLIST?",
       answer:
-        "Early waitlist members receive free founding member access when SparLink launches in their city.",
+        "Early waitlist members receive free founding member access when SparLink launches.",
     },
   ];
 
